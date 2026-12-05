@@ -3,9 +3,9 @@ Contributors: oh6kw
 Donate link: https://ko-fi.com/oh6kw
 Tags: membership, members, invoices, association, finland
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.9.0
+Stable tag: 4.9.1
 License: AGPLv3 or later
 License URI: https://www.gnu.org/licenses/agpl-3.0.html
 
@@ -144,6 +144,9 @@ The Finnish reference payment file (KTL / viitesiirtoaineisto), ISO 20022 camt.0
 15. Data check: missing details and things to fix; the list of missing details can be printed.
 
 == Changelog ==
+
+= 4.9.1 =
+* Tested with WordPress 7.2. No code changes.
 
 = 4.9.0 =
 * The settings page is now divided into tabs: Association, Members, Invoices, Email, Audit log, and Backups and removal. Invoice settings are grouped into boxes for all invoices, email invoices, paper invoices, reminders, payment confirmation and bookkeeping accounts. Only the layout changed – every setting is kept and still saved with one button.

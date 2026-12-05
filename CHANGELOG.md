@@ -2,6 +2,11 @@
 
 Tekijä: Jarno Jaskari (oh6kw). Versiosta 3.0 alkaen lisäosaa on kehitetty yhdessä Claude-tekoälyn (Anthropic) kanssa.
 
+## 4.9.1 (2026-12-05)
+
+- Testattu WordPress 7.2:lla (7.2-RC5, PHP 8.3): Plugin Check 2.2.0 kaikilla tarkistusluokilla ilman virheitä tai varoituksia, kaikki lisäosan sivut debug-tilassa ilman PHP-varoituksia.
+- readme.txt: *Tested up to* 7.2. Ei koodimuutoksia.
+
 ## 4.9.0 (2026-10-25)
 
 ### Asetussivu selkeämmäksi – vain ulkoasu muuttuu
